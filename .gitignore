@@ -1,0 +1,23 @@
+# Dataset files
+*.csv
+
+# Model checkpoints
+*.pt
+*.bin
+saved_model/
+best_mitigated_model/
+
+# Byte-compiled / cached
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Assignment description (not for submission)
+explanation.txt
