@@ -1,6 +1,5 @@
 # Auditing Content Moderation AI for Bias, Adversarial Robustness & Safety
-
-**Course:** Responsible & Explainable AI — FAST-NUCES  
+ 
 
 ---
 
